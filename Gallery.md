@@ -56,6 +56,10 @@ All plots are created with default settings.
 | :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
 |                            `sin(z) / z`                            |                            `cos(z) / z`                            |                            `tan(z) / z`                            |
 
+| <img src="https://nschloe.github.io/cplot/si.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/ci.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/lambertw.svg" width="70%"> |
+| :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
+|              Integral sine _Si_                      |         Integral cosine _Ci_                         |                            Lambert W function           |
+
 | <img src="https://nschloe.github.io/cplot/gamma.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/zeta.svg" width="70%"> |
 | :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
 |                       `scipy.special.gamma`                       |                       `scipy.special.digamma`                       |                          `mpmath.zeta`                           |
