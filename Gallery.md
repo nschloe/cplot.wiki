@@ -1,3 +1,5 @@
+All plots are created with default settings.
+
 | <img src="https://nschloe.github.io/cplot/z1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z3.svg" width="70%"> |
 | :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
 |                            `z ** 1`                            |                            `z ** 2`                            |                            `z ** 3`                            |
