@@ -11,7 +11,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/moebius1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius3.svg" width="70%"> |
 | :------------------------------------------------------------: | :-------------------------------------------------------------: | :-----------------------------------------------------------------: |
-|                            `(z + 1) / (z - 1)`                             |                         Another Möbius function                           |                       A third Möbius function                        |
+|                            `(z + 1) / (z - 1)`                             |                         Another Möbius transformation                           |                       A third Möbius transformation                        |
 
 | <img src="https://nschloe.github.io/cplot/re.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z-absz.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/conj.svg" width="70%"> |
 | :------------------------------------------------------------: | :----------------------------------------------------------------: | :--------------------------------------------------------------: |
