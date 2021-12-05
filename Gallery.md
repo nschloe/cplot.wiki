@@ -4,9 +4,14 @@ All plots are created with default settings.
 | :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
 |                            `z ** 1`                            |                            `z ** 2`                            |                            `z ** 3`                            |
 
-| <img src="https://nschloe.github.io/cplot/1z.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z+1-z-1.svg" width="70%"> |
+| <img src="https://nschloe.github.io/cplot/z1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z3.svg" width="70%"> |
+| :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
+|                            `1 / z`                            |                            `1 / z ** 2`                            |                            `1 / z ** 3`                            |
+
+
+| <img src="https://nschloe.github.io/cplot/moebius1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius3.svg" width="70%"> |
 | :------------------------------------------------------------: | :-------------------------------------------------------------: | :-----------------------------------------------------------------: |
-|                            `1 / z`                             |                          `1 / z ** 2`                           |                         `(z + 1) / (z - 1)`                         |
+|                            `(z + 1) / (z - 1)`                             |                         Another Möbius function                           |                       A third Möbius function                        |
 
 | <img src="https://nschloe.github.io/cplot/re.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z-absz.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/conj.svg" width="70%"> |
 | :------------------------------------------------------------: | :----------------------------------------------------------------: | :--------------------------------------------------------------: |
@@ -72,6 +77,11 @@ All plots are created with default settings.
 | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: |
 |                    Jacobi elliptic function `sn(0.6)`                    |                                `cn(0.6)`                                 |                                `dn(0.6)`                                 |
 
+
+| <img src="https://nschloe.github.io/cplot/jtheta1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/jtheta2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/jtheta3.svg" width="70%"> |
+| :----------------------------------------------------------------------: | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: |
+|                    Jacobi theta 1 with `q=0.1 * exp(0.1j * np.pi))`                    |      Jacobi theta 2 with the same `q`                                 |                              Jacobi theta 3 with the same `q`                             |
+
 | <img src="https://nschloe.github.io/cplot/bessel-1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel-2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel-3.svg" width="70%"> |
 | :------------------------------------------------------------------: | :------------------------------------------------------------------: | :------------------------------------------------------------------: |
 |                 Bessel function, first kind, order 1                 |                               order 2                                |                               order 3                                |
@@ -87,3 +97,8 @@ All plots are created with default settings.
 | <img src="https://nschloe.github.io/cplot/tanh-sinh.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/sinh-sinh.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/exp-sinh.svg" width="70%"> |
 | :-------------------------------------------------------------------: | :-------------------------------------------------------------------: | :------------------------------------------------------------------: |
 |                       `tanh(pi / 2 * sinh(z))`                        |                       `sinh(pi / 2 * sinh(z))`                        |                       `exp(pi / 2 * sinh(z))`                        |
+
+
+| <img src="https://nschloe.github.io/cplot/kleinj.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/dedekind-eta.svg" width="70%"> |
+| :-------------------------------------------------------------------: | :-------------------------------------------------------------------: |
+|         [Klein's _j_-invariant](https://en.wikipedia.org/wiki/J-invariant)                     |                 [Dedekind eta function](https://en.wikipedia.org/wiki/Dedekind_eta_function)                      |
