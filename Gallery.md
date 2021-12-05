@@ -4,7 +4,7 @@ All plots are created with default settings.
 | :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
 |                            `z ** 1`                            |                            `z ** 2`                            |                            `z ** 3`                            |
 
-| <img src="https://nschloe.github.io/cplot/z1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z3.svg" width="70%"> |
+| <img src="https://nschloe.github.io/cplot/1z.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1z3.svg" width="70%"> |
 | :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
 |                            `1 / z`                            |                            `1 / z ** 2`                            |                            `1 / z ** 3`                            |
 
