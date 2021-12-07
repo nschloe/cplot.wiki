@@ -31,7 +31,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/log.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/exp.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/exp2.svg" width="70%"> |
 | :-------------------------------------------------------------: | :-------------------------------------------------------------: | :--------------------------------------------------------------: |
-|                            `np.log`                             |                            `np.exp`                             |                            `np.exp2`                             |
+|                            [`np.log`](https://en.wikipedia.org/wiki/Logarithm)                             |                            `np.exp`                             |                            `np.exp2`                             |
 
 | <img src="https://nschloe.github.io/cplot/exp1z.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/zsin1z.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/cos1z.svg" width="70%"> |
 | :---------------------------------------------------------------: | :----------------------------------------------------------------: | :---------------------------------------------------------------: |
@@ -39,7 +39,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/exp-z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/11z2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/erf.svg" width="70%"> |
 | :----------------------------------------------------------------: | :--------------------------------------------------------------: | :-------------------------------------------------------------: |
-|                          `exp(- z ** 2)`                           |                        `1 / (1 + z ** 2)`                        |                       `scipy.special.erf`                       |
+|                          `exp(- z ** 2)`                           |                        [`1 / (1 + z ** 2)`](https://en.wikipedia.org/wiki/Runge%27s_phenomenon)                        |                       [Error function](https://en.wikipedia.org/wiki/Error_function)                       |
 
 | <img src="https://nschloe.github.io/cplot/sin.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/cos.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/tan.svg" width="70%"> |
 | :-------------------------------------------------------------: | :-------------------------------------------------------------: | :-------------------------------------------------------------: |
@@ -51,7 +51,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/sinh.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/cosh.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/tanh.svg" width="70%"> |
 | :--------------------------------------------------------------: | :--------------------------------------------------------------: | :--------------------------------------------------------------: |
-|                            `np.sinh`                             |                            `np.cosh`                             |                            `np.tanh`                             |
+|                            [`np.sinh`](https://en.wikipedia.org/wiki/Hyperbolic_functions)                             |                            `np.cosh`                             |                            `np.tanh`                             |
 
 | <img src="https://nschloe.github.io/cplot/arcsin.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/arccos.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/arctan.svg" width="70%"> |
 | :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
