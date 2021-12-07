@@ -19,7 +19,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/z6+1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z6-1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z-6+1.svg" width="70%"> |
 | :--------------------------------------------------------------: | :--------------------------------------------------------------: | :---------------------------------------------------------------: |
-|                           `z ** 6 + 1`                           |                           `z ** 6 - 1`                           |                          `z ** (-6) + 1`                          |
+|                           `z ** 6 + 1`                           |                           [`z ** 6 - 1`](https://en.wikipedia.org/wiki/Root_of_unity)                           |                          `z ** (-6) + 1`                          |
 
 | <img src="https://nschloe.github.io/cplot/zz.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/1zz.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z1z.svg" width="70%"> |
 | :------------------------------------------------------------: | :-------------------------------------------------------------: | :-------------------------------------------------------------: |
