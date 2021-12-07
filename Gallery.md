@@ -11,7 +11,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/moebius1.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius2.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/moebius3.svg" width="70%"> |
 | :------------------------------------------------------------: | :-------------------------------------------------------------: | :-----------------------------------------------------------------: |
-|                            `(z + 1) / (z - 1)`                             |                         Another Möbius transformation                           |                       A third Möbius transformation                        |
+|                            `(z + 1) / (z - 1)`                             |                         Another [Möbius transformation](https://en.wikipedia.org/wiki/M%C3%B6bius_transformation)                           |                       A third Möbius transformation                        |
 
 | <img src="https://nschloe.github.io/cplot/re.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/z-absz.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/conj.svg" width="70%"> |
 | :------------------------------------------------------------: | :----------------------------------------------------------------: | :--------------------------------------------------------------: |
@@ -63,7 +63,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/si.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/ci.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/lambertw.svg" width="70%"> |
 | :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
-|              Integral sine _Si_                      |         Integral cosine _Ci_                         |                            Lambert W function           |
+|              [Integral sine _Si_](https://en.wikipedia.org/wiki/Trigonometric_integral)                      |         Integral cosine _Ci_                         |                            [Lambert W function](https://en.wikipedia.org/wiki/Lambert_W_function)           |
 
 | <img src="https://nschloe.github.io/cplot/gamma.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/zeta.svg" width="70%"> |
 | :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
@@ -71,7 +71,7 @@ All plots are created with default settings.
 
 | <img src="https://nschloe.github.io/cplot/riemann-siegel-theta.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-siegel-z.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-xi.svg" width="70%"> |
 | :------------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :--------------------------------------------------------------------: |
-|                               [`mpmath.siegeltheta`](https://en.wikipedia.org/wiki/Riemann%E2%80%93Siegel_theta_function)                               |                               `mpmath.siegelz`                               |                               [Riemann-Xi](https://en.wikipedia.org/wiki/Riemann_Xi_function)                               |
+|                               [Riemann-Siegel theta function](https://en.wikipedia.org/wiki/Riemann%E2%80%93Siegel_theta_function)                               |                               `mpmath.siegelz`                               |                               [Riemann-Xi](https://en.wikipedia.org/wiki/Riemann_Xi_function)                               |
 
 | <img src="https://nschloe.github.io/cplot/ellipj-sn-06.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/ellipj-cn-06.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/ellipj-dn-06.svg" width="70%"> |
 | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: |
