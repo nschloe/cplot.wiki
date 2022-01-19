@@ -86,6 +86,10 @@ All plots are created with default settings.
 | :------------------------------------------------------------------: | :------------------------------------------------------------------: | :------------------------------------------------------------------: |
 |                 [Bessel function](https://en.wikipedia.org/wiki/Bessel_function), first kind, order 1                 |                               order 2                                |                               order 3                                |
 
+| <img src="https://nschloe.github.io/cplot/hankel1a.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/hankel1b.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/hankel2.svg" width="70%"> |
+| :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
+|                           Hankel function of first kind (n=1.0)                           |                           Hankel function of first kind (n=3.1)                           |                          Hankel function of second kind (n=1.0)                           |
+
 | <img src="https://nschloe.github.io/cplot/fresnel-s.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/fresnel-c.svg" width="70%"> | <img src="https://nschloe.github.io/cplot/faddeeva.svg" width="70%"> |
 | :-------------------------------------------------------------------: | :-------------------------------------------------------------------: | :------------------------------------------------------------------: |
 |                               [Fresnel S](https://en.wikipedia.org/wiki/Fresnel_integral)                               |                               [Fresnel C](https://en.wikipedia.org/wiki/Fresnel_integral)                               |                          [Faddeeva function](https://en.wikipedia.org/wiki/Faddeeva_function)                           |
