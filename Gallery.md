@@ -82,9 +82,13 @@ All plots are created with default settings.
 | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: | :----------------------------------------------------------------------: |
 |                    [Jacobi theta](https://en.wikipedia.org/wiki/Theta_function) 1 with `q=0.1 * exp(0.1j * np.pi))`                    |      Jacobi theta 2 with the same `q`                                 |                              Jacobi theta 3 with the same `q`                             |
 
-| <img src="https://nschloe.github.io/cplot/bessel-1.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel-2.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel-3.png" width="70%"> |
+| <img src="https://nschloe.github.io/cplot/bessel1-1.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel1-2.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel1-3.png" width="70%"> |
 | :------------------------------------------------------------------: | :------------------------------------------------------------------: | :------------------------------------------------------------------: |
-|                 [Bessel function](https://en.wikipedia.org/wiki/Bessel_function), first kind, order 1                 |                               order 2                                |                               order 3                                |
+|                 [Bessel function](https://en.wikipedia.org/wiki/Bessel_function), first kind, order 1                 |                               Bessel function, first kind, order 2                                |                              Bessel function, first kind, order 3                                |
+
+| <img src="https://nschloe.github.io/cplot/bessel2-1.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel2-2.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bessel2-3.png" width="70%"> |
+| :------------------------------------------------------------------: | :------------------------------------------------------------------: | :------------------------------------------------------------------: |
+|                 Bessel function, second kind, order 1                 |                              Bessel function, second kind, order 2                                |                              Bessel function, second kind, order 3                                |
 
 | <img src="https://nschloe.github.io/cplot/hankel1a.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hankel1b.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hankel2.png" width="70%"> |
 | :------------------------------------------------------------: | :------------------------------------------------------------: | :------------------------------------------------------------: |
