@@ -110,3 +110,7 @@ All plots are created with default settings.
 | <img src="https://nschloe.github.io/cplot/kleinj.png" width="70%"> | <img src="https://nschloe.github.io/cplot/dedekind-eta.png" width="70%"> |
 | :-------------------------------------------------------------------: | :-------------------------------------------------------------------: |
 |         [Klein's _j_-invariant](https://en.wikipedia.org/wiki/J-invariant)                     |                 [Dedekind eta function](https://en.wikipedia.org/wiki/Dedekind_eta_function)                      |
+
+| <img src="https://nschloe.github.io/cplot/lambert-1.png" width="70%"> | <img src="https://nschloe.github.io/cplot/lambert-von-mangoldt.png" width="70%"> | <img src="https://nschloe.github.io/cplot/lambert-liouville.png" width="70%"> |
+| :-------------------------------------------------------------------: | :-------------------------------------------------------------------: | :------------------------------------------------------------------: |
+|                      [Lambert series](https://en.wikipedia.org/wiki/Lambert_series) with 1s                        |                       Lambert series with von-Mangoldt-coefficients                        |                      Lambert series with Liouville-coefficients                        |
