@@ -65,9 +65,14 @@ All plots are created with default settings.
 | :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
 |              [Integral sine _Si_](https://en.wikipedia.org/wiki/Trigonometric_integral)                      |         Integral cosine _Ci_                         |                            [Lambert W function](https://en.wikipedia.org/wiki/Lambert_W_function)           |
 
-| <img src="https://nschloe.github.io/cplot/gamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/zeta.png" width="70%"> |
+
+| <img src="https://nschloe.github.io/cplot/zeta.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-1-3.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-24-25.png" width="70%"> |
 | :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
-|                       [`scipy.special.gamma`](https://en.wikipedia.org/wiki/Gamma_function)                       |                       [`scipy.special.digamma`](https://en.wikipedia.org/wiki/Digamma_function)                       |                          [`mpmath.zeta`](https://en.wikipedia.org/wiki/Riemann_zeta_function)                           |
+|                      [`mpmath.zeta`](https://en.wikipedia.org/wiki/Riemann_zeta_function)                       |                       [Hurwitz zeta function](https://en.wikipedia.org/wiki/Hurwitz_zeta_function) with `a = 1/3`         |                          Hurwitz zeta function with `a = 24/25`                   |
+
+| <img src="https://nschloe.github.io/cplot/gamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/dirichlet-eta.png" width="70%"> |
+| :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
+|                       [`scipy.special.gamma`](https://en.wikipedia.org/wiki/Gamma_function)                       |                       [`scipy.special.digamma`](https://en.wikipedia.org/wiki/Digamma_function)                       |                          [Dirichlet eta function](https://en.wikipedia.org/wiki/Dirichlet_eta_function)                         |
 
 | <img src="https://nschloe.github.io/cplot/riemann-siegel-theta.png" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-siegel-z.png" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-xi.png" width="70%"> |
 | :------------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :--------------------------------------------------------------------: |
