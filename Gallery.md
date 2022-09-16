@@ -53,6 +53,11 @@ All plots are created with default settings.
 | :--------------------------------------------------------------: | :--------------------------------------------------------------: | :--------------------------------------------------------------: |
 |                            [`np.sinh`](https://en.wikipedia.org/wiki/Hyperbolic_functions)                             |                            `np.cosh`                             |                            `np.tanh`                             |
 
+| <img src="https://nschloe.github.io/cplot/sech.png" width="70%"> | <img src="https://nschloe.github.io/cplot/csch.png" width="70%"> | <img src="https://nschloe.github.io/cplot/coth.png" width="70%"> |
+| :--------------------------------------------------------------: | :--------------------------------------------------------------: | :--------------------------------------------------------------: |
+|                            secans hyperbolicus                             |                            cosecans hyperbolicus                             |                           cotangent hyperbolicus                            |
+
+
 | <img src="https://nschloe.github.io/cplot/arcsin.png" width="70%"> | <img src="https://nschloe.github.io/cplot/arccos.png" width="70%"> | <img src="https://nschloe.github.io/cplot/arctan.png" width="70%"> |
 | :----------------------------------------------------------------: | :----------------------------------------------------------------: | :----------------------------------------------------------------: |
 |                            `np.arcsin`                             |                            `np.arccos`                             |                            `np.arctan`                             |
@@ -66,13 +71,18 @@ All plots are created with default settings.
 |              [Integral sine _Si_](https://en.wikipedia.org/wiki/Trigonometric_integral)                      |         Integral cosine _Ci_                         |                            [Lambert W function](https://en.wikipedia.org/wiki/Lambert_W_function)           |
 
 
-| <img src="https://nschloe.github.io/cplot/zeta.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-1-3.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-24-25.png" width="70%"> |
+| <img src="https://nschloe.github.io/cplot/zeta.png" width="70%"> | <img src="https://nschloe.github.io/cplot/bernoulli.png" width="70%"> | <img src="https://nschloe.github.io/cplot/dirichlet-eta.png" width="70%"> |
 | :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
-|                      [`mpmath.zeta`](https://en.wikipedia.org/wiki/Riemann_zeta_function)                       |                       [Hurwitz zeta function](https://en.wikipedia.org/wiki/Hurwitz_zeta_function) with `a = 1/3`         |                          Hurwitz zeta function with `a = 24/25`                   |
+|                      [`mpmath.zeta`](https://en.wikipedia.org/wiki/Riemann_zeta_function)                       |                       Bernoulli function         |    [Dirichlet eta function](https://en.wikipedia.org/wiki/Dirichlet_eta_function)    |
 
-| <img src="https://nschloe.github.io/cplot/gamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/dirichlet-eta.png" width="70%"> |
+| <img src="https://nschloe.github.io/cplot/hurwitz-zeta-1-3.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-24-25.png" width="70%"> | <img src="https://nschloe.github.io/cplot/hurwitz-zeta-3i-4.png" width="70%"> |
 | :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
-|                       [`scipy.special.gamma`](https://en.wikipedia.org/wiki/Gamma_function)                       |                       [`scipy.special.digamma`](https://en.wikipedia.org/wiki/Digamma_function)                       |                          [Dirichlet eta function](https://en.wikipedia.org/wiki/Dirichlet_eta_function)                         |
+|                       [Hurwitz zeta function](https://en.wikipedia.org/wiki/Hurwitz_zeta_function) with `a = 1/3`         |                          Hurwitz zeta function with `a = 24/25`                   |                          Hurwitz zeta function with `a = 3 + 4i`                |
+
+
+| <img src="https://nschloe.github.io/cplot/gamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/reciprocal-gamma.png" width="70%"> | <img src="https://nschloe.github.io/cplot/digamma.png" width="70%"> |
+| :---------------------------------------------------------------: | :-----------------------------------------------------------------: | :--------------------------------------------------------------: |
+|                       [`scipy.special.gamma`](https://en.wikipedia.org/wiki/Gamma_function)                       |                       [reciprocal Gamma](https://en.wikipedia.org/wiki/Reciprocal_gamma_function)                       |                          [`scipy.special.digamma`](https://en.wikipedia.org/wiki/Digamma_function)                      |
 
 | <img src="https://nschloe.github.io/cplot/riemann-siegel-theta.png" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-siegel-z.png" width="70%"> | <img src="https://nschloe.github.io/cplot/riemann-xi.png" width="70%"> |
 | :------------------------------------------------------------------------------: | :--------------------------------------------------------------------------: | :--------------------------------------------------------------------: |
